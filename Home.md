@@ -1,1 +1,1 @@
-Welcome to the Anatomy-Transcriptomics-Portal-Wiki wiki!
+Welcome to the Anatomy Transcriptomics Portal wiki!
