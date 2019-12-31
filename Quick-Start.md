@@ -5,7 +5,7 @@
 * do that
 * now this
 * now that
-* yay done
+* Enjoy
 
 # Referencing Anatomic Images from Transcriptomics Data  
 (for a detailed view go [here](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/Transcriptomics-Anatomy))
