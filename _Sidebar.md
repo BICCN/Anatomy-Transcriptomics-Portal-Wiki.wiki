@@ -4,5 +4,6 @@
 4. [Referencing Anatomic Images from Transcriptomic Data](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/Transcriptomics-Anatomy)
 5. [Upload Transcriptomics data to the SCP](https://github.com/broadinstitute/single_cell_portal/wiki/Uploading-Data)
 6. [Overview of SCP visualizations](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/visualization)
+* [Scatter Plots](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/scatter-plots-detail)
 7. [How to annotate cells and share](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/annotate)
 8. [Learn more](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/learn-more)
