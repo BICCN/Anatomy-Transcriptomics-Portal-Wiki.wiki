@@ -5,4 +5,4 @@
 5. [Upload Transcriptomics data to the SCP](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/upload)
 6. [Overview of SCP visualizations](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/visualization)
 7. [How to annotate cells and share](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/annotate)
-8. [SCP learn more](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/annotate)
+8. [Learn more](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/learn-more)
