@@ -75,20 +75,24 @@ The annotations you create are private to you. Although they may be derived from
 ## 1. Accessing Your Annotations
 After logging in, select your name in the upper right-hand corner.   
 
-![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/31.png)   
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/31-my-area.png.png)   
 
 Now select "My Annotations"   
 
-![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/32.png)   
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/32-my-annotations.png)   
 
 ## 2. Managing Annotations   
 
-You should now have a listing of your annotations, information about those annotations, and buttons allowing you to manage your annotations. The "delete" button will allow you to delete your annotation (but not the associated study), and edit will allow you to change label names and share the annotation group.   
+You should now have a listing of your annotations, information about those annotations, and buttons allowing you to manage your annotations. The "delete" button will allow you to delete your annotation (but not the associated study), and edit will allow you to change label names and share the annotation group. If you are the owner of both the annotation and the study it came from, you will have an option to publish the annotations. This will add the annotations to the original study making them (public, private, or shared based on the permissions of the study).  
 
-![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/33.png)   
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/33-managing-annotations.png)   
 
 ## 3. Sharing Annotations
 
-To share an annotation, select "Share Study", then add the email of the person and the type of permission. View allows them to view the annotations, edit allows them to manage the annotation (eg. deleting, editing, sharing). Select "Submit" to save the new permissions. If you are the owner of both the annotation and the study it came from, you will have an option to publish the annotations. This will add the annotations to the original study making them (public, private, or shared based on the permissions of the study).
+To share an annotation, select "Share Study", then add the email of the person and the type of permission. View allows them to view the annotations, edit allows them to manage the annotation (eg. deleting, editing, sharing).   
 
-![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/34.png)   
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/34-sharing-annotations.png) 
+
+## 4. Select "Submit" to save the new permissions.
+
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/35-submit-changes.png)   
