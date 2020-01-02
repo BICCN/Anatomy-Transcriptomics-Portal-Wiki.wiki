@@ -50,11 +50,20 @@ Continue selecting cells if interested, in this tutorial we stop at this point. 
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/18-create-annotations.png)   
 
-## 12. View your annotations.   
+## 12. Select your annotations.   
 
-Go to the explore tab to view your annotations. Select "view options" the name you gave the group of labels. These visualizations are private to you, only you may see them after logging in.   
+Go to the initial explore tab, the easiest way to do this is to click on the "Summary" tab then the "Explore" tab. Select "view options" the name you gave the group of labels.   
 
-![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/18-create-annotations.png)
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/19-view-options.png)   
+
+Select the new annotations you created.   
+
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/20-select-new-annotations.png)   
+
+# 13. View your annotations   
+These visualizations are private to you, only you may see them after logging in.   
+
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/21-view-new-annotations.png)  
 
 # Sharing or Publishing Annotations
 
