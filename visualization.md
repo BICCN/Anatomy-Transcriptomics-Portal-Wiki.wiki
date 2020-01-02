@@ -18,7 +18,7 @@ Often used when visualizing multiple genes/isoforms over groups of cells (or oth
 
 This visualization is used in many fields that leverage multivariate statistics and is commonly used in Computational Biology. In the portal, this visualization shows the gene/isoform expression of multiple genes in individual cells. This visualization is used as a higher resolution representation of portal dot plots.   
 
-* Ideograms (Details)   
+* Ideograms ([Details](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/ideogram-detail))   
 
 This visualization enables one to view gene expression organized by genomic region. Specifically, average gene expression is shown along chromosomes and stratified by cell groups (or other labels provided by study creators).   
  
