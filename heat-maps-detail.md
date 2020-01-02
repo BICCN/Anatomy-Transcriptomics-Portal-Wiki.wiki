@@ -4,4 +4,4 @@ Heat maps allow us to view multiple genes/isoform measurements (expression here)
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/heat-map.png)   
 
-This heat map shows gene expression of several searched genes (as rows) with cells as columns. At the top of the heat map, a color bar is given to indicate which group the cells belong to. This grouping corresponds to the currently selected labels in the study (and can be changed if there are multiple groups of labels in the study).
+This heat map shows gene expression of several searched genes (as rows) with cells as columns. At the top of the heat map, a color bar is given to indicate which group the cells belong to. This grouping corresponds to the currently selected labels in the study (and can be changed if there are multiple groups of labels in the study). The genes shown here are the same genes shown in the [dot plot example](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/dot-plots-detail).
