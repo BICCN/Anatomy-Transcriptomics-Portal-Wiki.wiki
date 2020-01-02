@@ -1,1 +1,3 @@
-https://singlecell.broadinstitute.org/single_cell/study/SCP388/md783-at62-sn?scpbr=biccn-anatomy-and-morphology-project#study-summary
+# Genome Browser   
+
+Genome Browsers allow us to look at the read support for sequencing-based assays. In transcriptomics, this would be looking at the reads that are evidence of the expression of a gene; showing both read alignments and known annotations for a gene's location on the genome. We show an example of the read-support for GAD2 in [Brain MD783](https://singlecell.broadinstitute.org/single_cell/study/SCP388/md783-at62-sn?scpbr=biccn-anatomy-and-morphology-project#study-summary).   
