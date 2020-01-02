@@ -22,6 +22,6 @@ This visualization is used in many fields that leverage multivariate statistics 
 
 This visualization enables one to view gene expression organized by genomic region. Specifically, average gene expression is shown along chromosomes and stratified by cell groups (or other labels provided by study creators).   
  
-* Genome Browser (IGV) (Details)   
+* Genome Browser (IGV) ([Details](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/genome-browser-detail))   
 
 Sequence data provided in BAMs can be explored in genome browsers in the portal. This allows read level data to be viewed and explored.   
