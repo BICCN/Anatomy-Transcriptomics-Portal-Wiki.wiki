@@ -36,7 +36,8 @@ The study must have a cell ordination/scatter plot visualization to proceed). An
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/15-label-name.png)   
 
-## 9. Continue to select cells if interested (by clicking on the plot again and using the lasso).   
+## 9. Continue to select cells if interested.    
+(by clicking on the plot again and using the lasso)   
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/16-lasso2-name.png)   
 
