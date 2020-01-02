@@ -4,7 +4,7 @@
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/01-go-to-portal.png)
  
-2. Select a study. The resulting summary tab will describe the study.  
+2. Select a [study](https://singlecell.broadinstitute.org/single_cell/study/SCP478/single-nuclei-dataset-sn-vta-md720#study-summary). The resulting summary tab will describe the study.  
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/02-select-study.png)
  
