@@ -1,0 +1,7 @@
+# Viewing Multiple Gene Expression   
+
+Dot plots are often used when visualizing multiple genes/isoforms over groups of cells (or other labels provided by the study creators). This dot plot is created by searching more than 1 genes (GAD2, ) in the study from [Brain MD70](https://singlecell.broadinstitute.org/single_cell/study/SCP478/single-nuclei-dataset-sn-vta-md720#study-summary). (You can search these genes yourself in the [explore tab](https://singlecell.broadinstitute.org/single_cell/study/SCP478/single-nuclei-dataset-sn-vta-md720#study-visualize) of the study).
+
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/dot-plot.png)
+
+These plots show both the magnitude of expression (eg. average expression over the group) and prevalence (eg. proportion of cells expressing the gene/isoform) of the gene's activity. These summaries combined help give an overview of sparse measurements like single-cell transcriptomics.
