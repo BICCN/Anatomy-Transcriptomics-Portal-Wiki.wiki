@@ -75,7 +75,7 @@ The annotations you create are private to you. Although they may be derived from
 ## 1. Accessing Your Annotations
 After logging in, select your name in the upper right-hand corner.   
 
-![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/31-my-area.png.png)   
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/31-my-area.png)   
 
 Now select "My Annotations"   
 
