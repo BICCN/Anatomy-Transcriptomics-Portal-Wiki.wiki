@@ -4,4 +4,4 @@ Genome Browsers allow us to look at the read support for sequencing-based assays
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/genome-browser.png)   
 
-This visualization is using IGV.js to show several tracks (rows) of data showing the read-support of GAD2 expression in the selected BAM. At the very top, the position of GAD2 is shown in chromosome 2 (red line). The next track down shows annotations giving the context of known gene model for GAD2, and lower we see the reads that aligned to this region of the chromosome.
+This visualization shows several tracks (rows) of data showing the read-support of GAD2 expression in the selected BAM. At the very top, the position of GAD2 is shown in chromosome 2 (red line). The next track down shows annotations giving the context of known gene model for GAD2, and lower we see the reads that aligned to this region of the chromosome. This visualization uses IGV.js which is a complex offering significant functionality; these advanced features can be accessed using the gears to the right of the tracks.   
