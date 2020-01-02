@@ -2,7 +2,8 @@
 
 Although cell annotations can be uploaded at the creation of a study, later anyone viewing a created study can annotate and share cell groups (even if the study was not originally created by you). Try it for yourself!   
 
-## 1. Go to the Anatomy and Trancriptomics Portal. [Click here](https://singlecell.broadinstitute.org/single_cell?scpbr=biccn-anatomy-and-morphology-project) and log in.   
+## 1. Go to the Anatomy and Trancriptomics Portal.   
+[Click here](https://singlecell.broadinstitute.org/single_cell?scpbr=biccn-anatomy-and-morphology-project) and log in.   
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/10-login.png)   
 
@@ -10,7 +11,8 @@ Although cell annotations can be uploaded at the creation of a study, later anyo
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/02-select-study.png)   
 
-## 3. Go to the explore tab (the study must have a cell ordination/scatter plot visualization to proceed). An example is shown below.   
+## 3. Go to the explore tab.   
+The study must have a cell ordination/scatter plot visualization to proceed). An example is shown below.   
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/03-explore-study.png)   
 
@@ -34,11 +36,12 @@ Although cell annotations can be uploaded at the creation of a study, later anyo
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/15-label-name.png)   
 
-## 9. Continue to select cells if interested. By clicking on the plot again and using the lasso.   
+## 9. Continue to select cells if interested (by clicking on the plot again and using the lasso).   
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/16-lasso2-name.png)   
 
-## 10. Name the new selection of cells. (Continue selecting cells if interested, in this tutorial we stop at this point). When done, name the unselected group of cells.   
+## 10. Name the new selection of cells.   
+Continue selecting cells if interested, in this tutorial we stop at this point. When done, name the unselected group of cells.   
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/17-label2-name.png)   
 
@@ -46,7 +49,9 @@ Although cell annotations can be uploaded at the creation of a study, later anyo
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/18-create-annotations.png)   
 
-11. Go to the explore tab to view your annotations. Select "view options" the name you gave the group of labels. These visualizations are private to you, only you may see them after logging in.   
+## 12. View your annotations.   
+
+Go to the explore tab to view your annotations. Select "view options" the name you gave the group of labels. These visualizations are private to you, only you may see them after logging in.   
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/18-create-annotations.png)
 
