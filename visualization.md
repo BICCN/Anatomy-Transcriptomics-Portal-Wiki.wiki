@@ -2,7 +2,7 @@ There are many interactive visualizations made available in the joint [Anatomy-T
 
 # Visualizations (Summary)   
 
-* Cell Ordinations (eg. PCA, t-SNE, UMAP) (Details)  
+* Cell Ordinations (eg. PCA, t-SNE, UMAP) (Details)[https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/scatter-plots-detail]  
  
 Visualization used to show (at a high level) cells that are related. Clusters of cells are often of interest. These (scatter) plots are available in both 2 and 3 dimensions.   
 
