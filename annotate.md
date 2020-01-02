@@ -60,10 +60,35 @@ Select the new annotations you created.
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/20-select-new-annotations.png)   
 
-# 13. View your annotations   
+## 13. View your annotations.   
+
 These visualizations are private to you, only you may see them after logging in.   
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/21-view-new-annotations.png)  
 
-# Sharing or Publishing Annotations
+## 14. Using Expression to Make Labels.
 
+# Sharing or Publishing Annotations   
+
+The annotations you create are private to you. Although they may be derived from studies you did not create, only you can see them. You do have the option of deleting and sharing those annotations. Let's show you how.
+
+## 1. Accessing Your Annotations
+After logging in, select your name in the upper right-hand corner.   
+
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/31.png)   
+
+Now select "My Annotations"   
+
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/32.png)   
+
+## 2. Managing Annotations   
+
+You should now have a listing of your annotations, information about those annotations, and buttons allowing you to manage your annotations. The "delete" button will allow you to delete your annotation (but not the associated study), and edit will allow you to change label names and share the annotation group.   
+
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/33.png)   
+
+## 3. Sharing Annotations
+
+To share an annotation, select "Share Study", then add the email of the person and the type of permission. View allows them to view the annotations, edit allows them to manage the annotation (eg. deleting, editing, sharing). Select "Submit" to save the new permissions. If you are the owner of both the annotation and the study it came from, you will have an option to publish the annotations. This will add the annotations to the original study making them (public, private, or shared based on the permissions of the study).
+
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/34.png)   
