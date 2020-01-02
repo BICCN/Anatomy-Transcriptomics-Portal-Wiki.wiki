@@ -6,7 +6,7 @@ Often a first question when performing single-cell analysis is which cells are s
 
 Here is an example of a 2D scatter plot of cells from [Brain MD70](https://singlecell.broadinstitute.org/single_cell/study/SCP478/single-nuclei-dataset-sn-vta-md720#study-summary). Although a picture is shown here, the live interactive plot can be found [here](https://singlecell.broadinstitute.org/single_cell/study/SCP473/single-nuclei-dataset-ent-md720?scpbr=biccn-anatomy-and-morphology-project#study-visualize).   
 
-![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/2d-scatter-plot.png) 
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/2-d-scatter-plot.png) 
 
 ## 3D Plot   
 
