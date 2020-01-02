@@ -10,7 +10,7 @@ Visualization used to show (at a high level) cells that are related. Clusters of
 
 Plotted to show a gene/isoform's expression over groups of cells (or other labels provided by study creators). Violin plots tend to work better than boxplots given the zero-inflated or multimodal nature of the data.   
 
-* Dot Plots (Details)   
+* Dot Plots ([Details](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/dot-plots-detail))   
 
 Often used when visualizing multiple genes/isoforms over groups of cells (or other labels provided by the study creators). These plots show both the magnitude of expression (eg. average expression over the group) and prevalence (eg. proportion of cells expressing the gene/isoform) of the gene's activity. These summaries combined help give an overview of sparse measurements like single-cell transcriptomics.   
 
