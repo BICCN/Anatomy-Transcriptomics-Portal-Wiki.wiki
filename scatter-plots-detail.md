@@ -10,4 +10,6 @@ Here is an example of a 2D scatter plot of cells from [Brain MD70](https://singl
 
 ## 3D Plot   
 
-Here is an example of a 3D scatter plot of cells showing a trajectory (diffusion components) analysis derived from data from a [Small Intestinal Epithelium study](https://singlecell.broadinstitute.org/single_cell/study/SCP44/small-intestinal-epithelium#study-summary). Although a picture is shown here, the live interactive plot can be found [here](https://singlecell.broadinstitute.org/single_cell/study/SCP44/small-intestinal-epithelium#study-visualize) (please select "Regional Diversity of IECs (Figure 2c)(DC)" in view options found on the upper right). 
+Here is an example of a 3D scatter plot of cells showing a trajectory (diffusion components) analysis derived from data from a [Small Intestinal Epithelium study](https://singlecell.broadinstitute.org/single_cell/study/SCP44/small-intestinal-epithelium#study-summary). Although a picture is shown here, the live interactive plot can be found [here](https://singlecell.broadinstitute.org/single_cell/study/SCP44/small-intestinal-epithelium#study-visualize) (please select "Regional Diversity of IECs (Figure 2c)(DC)" in view options found on the upper right).   
+
+![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/3-d-scatter-plot.png)   
