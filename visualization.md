@@ -6,7 +6,7 @@ There are many interactive visualizations made available in the joint [Anatomy-T
  
 Visualization used to show (at a high level) cells that are related. Clusters of cells are often of interest. These (scatter) plots are available in both 2 and 3 dimensions.   
 
-* Violin Plots (Details)  
+* Violin Plots ([Details](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/violin-plots-detail))  
 
 Plotted to show a gene/isoform's expression over groups of cells (or other labels provided by study creators). Violin plots tend to work better than boxplots given the zero-inflated or multimodal nature of the data.   
 
