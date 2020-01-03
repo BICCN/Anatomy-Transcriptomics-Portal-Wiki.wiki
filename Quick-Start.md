@@ -1,10 +1,10 @@
 # Referencing Transcriptomics Data from Anatomic Images  
 (for a detailed view go [here](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/wiki/Anatomy-Transcriptomics))
 
-* do this
-* do that
-* now this
-* now that
+* Go to the [Brain Architecture - Cell Type - RNAseq portal](http://www.braincircuits.org/cell-type/rnaseq/)
+* Select a dataset and click on "View section".
+* Navigate through the sections using the bottom filmstrips of coronal sections or sagittal view navigation tool in the lower right corner. 
+* When there is a punch in the section, in the top banner, click on "snRNAseq data link".
 * Enjoy!
 
 # Referencing Anatomic Images from Transcriptomics Data  
