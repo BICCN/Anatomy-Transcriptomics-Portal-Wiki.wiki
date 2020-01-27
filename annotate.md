@@ -68,6 +68,8 @@ These visualizations are private to you, only you may see them after logging in.
 
 ## 14. Using Expression to Make Labels.
 
+You can also create annotations after querying genes. Simply follow the above tutorial but on the resulting scatter plot after a gene is queried.   
+
 # Sharing or Publishing Annotations   
 
 The annotations you create are private to you. Although they may be derived from studies you did not create, only you can see them. You do have the option of deleting and sharing those annotations. Let's show you how.
