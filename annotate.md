@@ -12,7 +12,7 @@ Although cell annotations can be uploaded at the creation of a study, later anyo
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/02-select-study.png)   
 
 ## 3. Go to the explore tab.   
-The study must have a cell ordination/scatter plot visualization to proceed). An example is shown below.   
+The study must have a cell ordination/scatter plot visualization to proceed. An example is shown below.   
 
 ![](https://github.com/BICCN/Anatomy-Transcriptomics-Portal-Wiki/blob/master/figures/03-explore-study.png)   
 
